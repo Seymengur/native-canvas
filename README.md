@@ -109,7 +109,7 @@ LIVE_EVAL=1 npm test                # bash
 | Test paketi | Komut | Sonuç | Tarih |
 |---|---|---|---|
 | Vitest (şema + golden, fixture) | `npm test` | 37 geçti, 1 atlandı (LIVE_EVAL) | 2026-12-18 |
-| Golden set — LIVE_EVAL (type doğruluğu / şema geçerliliği) | `LIVE_EVAL=1 npm test` | Golden set — LIVE_EVAL (type doğruluğu / şema geçerliliği) | `LIVE_EVAL=1 npm test` | **10/10 (%100) type doğruluğu, 10/10 (%100) şema geçerliliği** (`gemini-3.5-flash-lite`, `temperature: 0`, 61.59s) | 2026-12-18 | |
+| Golden set — LIVE_EVAL (type doğruluğu / şema geçerliliği) | `LIVE_EVAL=1 npm test` | **10/10 (%100) type doğruluğu, 10/10 (%100) şema geçerliliği** (`gemini-3.5-flash-lite`, `temperature: 0`, 61.59s) | 2026-12-18 |
 | Playwright E2E + görsel regresyon | `npm run test:e2e` | 2 geçti, 1 atlandı (docs) | 2026-12-18 |
 | Build | `npm run build` | Başarılı | 2026-12-18 |
 
