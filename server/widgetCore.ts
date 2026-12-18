@@ -1,4 +1,4 @@
-﻿import { WidgetRequestSchema, WidgetSchema, isSafeUrl, type Widget, type WidgetRequest } from '../src/lib/schema';
+﻿import { WidgetRequestSchema, WidgetSchema, isSafeUrl, type Widget, type WidgetRequest } from '../src/lib/schema.js';
 
 export const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
 const geminiUrl = (model: string) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;

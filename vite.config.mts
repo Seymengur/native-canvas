@@ -1,7 +1,7 @@
 ﻿import { loadEnv, type Plugin } from 'vite';
 import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
-import { handleWidget } from './server/widgetCore';
+import { handleWidget } from './server/widgetCore.js';
 
 /**
  * Geliştirme middleware'i: `npm run dev` sırasında /api/widget isteklerini

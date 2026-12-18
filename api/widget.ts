@@ -1,4 +1,4 @@
-﻿import { handleWidget } from '../server/widgetCore';
+﻿import { handleWidget } from '../server/widgetCore.js';
 
 // Vercel Serverless Function. API anahtarı YALNIZCA process.env.GEMINI_API_KEY'den okunur.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

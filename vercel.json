@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/widget.ts": {
+      "maxDuration": 30
+    }
+  }
+}

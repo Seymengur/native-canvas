@@ -1,6 +1,7 @@
 {
   "name": "ai-native-canvas",
   "private": true,
+  "type": "module",
   "version": "1.0.0",
   "description": "YZM301 - AI-Native Tuval: doğal dil niyetinden dinamik widget üreten tuval uygulaması",
   "scripts": {
