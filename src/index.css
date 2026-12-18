@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+.dot-grid {
+  background-color: #f8fafc;
+  background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+.react-grid-item.react-grid-placeholder {
+  background: #94a3b8 !important;
+  border-radius: 1rem;
+}
+.react-resizable-handle {
+  z-index: 5;
+}
