@@ -67,7 +67,6 @@ Anahtarı <https://aistudio.google.com/apikey> adresinden ücretsiz alabilirsini
 1. Depoyu GitHub'a gönderin ve Vercel'de **Add New → Project** ile içe aktarın (Framework: Vite, otomatik algılanır).
 2. **Settings → Environment Variables** altında `GEMINI_API_KEY` ekleyin (Production/Preview).
 3. **Deploy**. `api/widget.ts` otomatik olarak `/api/widget` serverless fonksiyonu olur.
-4. Canlı linki yukarıdaki yer tutucuya yazın.
 
 CLI ile: `npx vercel --prod`
 
@@ -109,8 +108,8 @@ LIVE_EVAL=1 npm test                # bash
 
 | Test paketi | Komut | Sonuç | Tarih |
 |---|---|---|---|
-| Vitest (şema + golden, fixture) | `npm test` | 34 geçti, 1 atlandı (LIVE_EVAL) | 2026-12-18 |
-| Golden set — LIVE_EVAL (type doğruluğu / şema geçerliliği) | `LIVE_EVAL=1 npm test` | _(doldurun)_ | |
+| Vitest (şema + golden, fixture) | `npm test` | 37 geçti, 1 atlandı (LIVE_EVAL) | 2026-12-18 |
+| Golden set — LIVE_EVAL (type doğruluğu / şema geçerliliği) | `LIVE_EVAL=1 npm test` | Golden set — LIVE_EVAL (type doğruluğu / şema geçerliliği) | `LIVE_EVAL=1 npm test` | **10/10 (%100) type doğruluğu, 10/10 (%100) şema geçerliliği** (`gemini-3.5-flash-lite`, `temperature: 0`, 61.59s) | 2026-12-18 | |
 | Playwright E2E + görsel regresyon | `npm run test:e2e` | 2 geçti, 1 atlandı (docs) | 2026-12-18 |
 | Build | `npm run build` | Başarılı | 2026-12-18 |
 
