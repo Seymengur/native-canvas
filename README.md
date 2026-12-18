@@ -2,8 +2,8 @@
 
 **YZM301** dersi için geliştirilen, kullanıcının doğal dildeki (Türkçe/İngilizce) niyetinden **dinamik widget'lar (kutular)** üreten bir web uygulaması. Kullanıcı "15 Ocak final sınavıma geri sayım koy" yazar; yapay zekâ uygun kutu **tanımını** (JSON) seçer, kullanıcı önizlemede onaylar ve kutu tuvale sabitlenir.
 
-- 🔗 **Canlı link:** `https://<CANLI-LINK-YER-TUTUCU>.vercel.app`
-- 🎥 **YouTube demo videosu:** `https://youtu.be/<VIDEO-ID-YER-TUTUCU>`
+- 🔗 **Canlı link:** `native-canvas.vercel.app`
+- 🎥 **YouTube demo videosu:** `https://youtu.be/7bYuODI-fvc`
 
 ## Ekran Görüntüleri
 
